@@ -1,0 +1,454 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* VARIABLES DE DISEÑO */
+:root {
+  --color-primary: #2ecc71;   /* verde Parrot */
+  --color-dark: #1e1e1e;
+  --color-gray: #666666;
+  --color-light: #f9f9f9;
+  --font-main: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: #ffffff;
+  color: var(--color-dark);
+  line-height: 1.6;
+}
+
+header {
+  border-bottom: 1px solid #eaeaea;
+}
+
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.2rem 2rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.logo img {
+  width: 68px;
+  height: 68px;          /* ahora sí se define */
+  border-radius: 50%;    /* convierte el área en un círculo */
+  object-fit: cover;    /* recorta sin deformar */
+}
+
+.logo img {
+  border: 0px solid #eaeaea;
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--color-dark);
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: var(--color-primary);
+}
+/*limpar lo del hero en uno solo, invertigar como hacerlo*/
+.hero {
+  max-width: 1100px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: var(--color-gray);
+  max-width: 520px;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  padding: 0.8rem 1.6rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+section {
+  max-width: 1100px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+}
+
+section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+}
+
+section ul {
+  list-style: none;
+}
+
+section li {
+  margin-bottom: 0.8rem;
+}
+
+form {
+  max-width: 420px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  font-family: inherit;
+}
+
+button {
+  background-color: var(--color-dark);
+  color: #ffffff;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 6rem;
+  padding: 2rem;
+  text-align: center;
+  color: var(--color-gray);
+  border-top: 1px solid #eaeaea;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  color: var(--color-gray);
+}
+
+.hero p {
+  max-width: 520px;
+}
+
+.hero {
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+}
+
+.btn {
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #27ae60;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+.hero {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 32px;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 14px 32px;
+  background-color: #6BCF8E;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+.btn-primary:hover {
+  background-color: #5BBE7E;
+}
+
+/* SECCIÓN DE SOLUCIONES */
+.solutions {
+  /* Arriba/Abajo: Mínimo 40px, Ideal 8vw, Máximo 100px */
+  /* Izquierda/Derecha: Mínimo 20px, Ideal 5vw, Máximo 80px */
+  padding: clamp(40px, 8vw, 100px) clamp(20px, 5vw, 80px);
+}
+.solutions-header {
+  max-width: 600px;
+  margin-bottom: 60px;
+}
+.solutions-header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+}
+.solutions-header p {
+  color: #555;
+}
+.solutions-list {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap; /* Permite que las tarjetas bajen a la siguiente línea si no caben */
+}
+.solution-card {
+  flex: 1;
+  padding: 32px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+}
+.solution-card:hover {
+  border-color: #6BCF8E; /* Cambia el color del borde al pasar el ratón */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Añade una sombra suave */
+  transition: all 0.3s ease; /* Hace que el cambio sea suave, no brusco */
+}
+.solution-card h3 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+.solution-card p {
+  color: #555;
+  margin-bottom: 20px;
+}
+.solution-status {
+  font-size: 0.85rem;
+  color: #6BCF8E;
+}
+
+/* DESARROLLO A MEDIDA */ 
+.custom-dev {
+  padding: 100px 80px;
+  background-color: #f9f9f9;
+}
+.custom-dev-content {
+  max-width: 700px;
+}
+.custom-dev h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.custom-dev-description {
+  color: #555;
+  margin-bottom: 32px;
+}
+
+.custom-dev-list {
+  list-style: none;
+  padding: 0;
+}
+
+.custom-dev-list li {
+  margin-bottom: 12px;
+  padding-left: 20px;
+  position: relative;
+}
+.custom-dev-list li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  color: #6BCF8E;
+}
+
+/* SECCION DE TECNOLOGIAS */
+.technologies {
+  padding: 100px 80px;
+}
+.technologies-content {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+/*
+.technologies-content {
+  max-width: 900px;
+}*/
+.technologies-description {
+  max-width: 600px;
+  color: #555;
+  margin-bottom: 60px;
+}
+.technologies-groups {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.tech-group {
+  flex: 1;
+}
+
+.tech-group h3 {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+}
+.tech-group ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tech-group li {
+  margin-bottom: 10px;
+  color: #555;
+}
+.tech-group li::before {
+  content: "– ";
+  color: #6BCF8E;
+}
+@media (max-width: 768px) {
+  .technologies-groups {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/*seccion contacto*/
+.contact {
+  padding: 120px 80px;
+  background-color: #fafafa;
+}
+.contact-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 80px;
+}
+.contact-text {
+  max-width: 420px;
+}
+.contact-text h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.contact-text p {
+  font-size: 18px;
+  color: #555;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 420px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 16px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+}
+.contact-form button {
+  margin-top: 12px;
+  padding: 14px;
+  font-size: 16px;
+  background-color: #6bcf8e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background-color: #5bbf7d;
+}
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+
+/* FOOTER */
+.footer {
+  padding: 60px 80px;
+  background-color: #111;
+  color: #fff;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-left h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+.footer-left p {
+  font-size: 14px;
+  color: #aaa;
+}
+.footer-right p {
+  font-size: 14px;
+  color: #aaa;
+}
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
+
+/*Ajustes adicionales*/
+html {
+  scroll-behavior: smooth;
+}
